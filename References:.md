@@ -1,2 +1,3 @@
 * Blog for Basics of Docker File: https://takacsmark.com/dockerfile-tutorial-by-example-dockerfile-best-practices-2018/
 * Dockerizing Jmeter: https://www.blazemeter.com/blog/make-use-of-docker-with-jmeter-learn-how
+* Publishing Multiple Ports: https://stackoverflow.com/questions/20845056/how-can-i-expose-more-than-1-port-with-docker
