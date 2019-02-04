@@ -3,7 +3,7 @@
 * Publishing Multiple Ports: https://stackoverflow.com/questions/20845056/how-can-i-expose-more-than-1-port-with-docker
 * Docker Alpine Image: https://github.com/gliderlabs/docker-alpine
 * http://containertutorials.com/docker-compose/spring-boot-app.html
-
+http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-compose
 
 
 
