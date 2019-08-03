@@ -37,7 +37,8 @@
 |docker stop [container name or ID]	| Stop a container. |
 |docker rm -f [container name or ID]	| Delete a container.|
 |docker exec [container name or ID] shell command |	Executes a command within a running container.|
-
+|docker inspect |looks at all the info on a container (including IP address).|
+|docker top |shows running processes in container.|
 
 ### Docker volumes
 
