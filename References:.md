@@ -1,3 +1,4 @@
+* https://github.com/wsargent/docker-cheat-sheet#prune
 * https://github.com/wsargent/docker-cheat-sheet
 * Blog for Basics of Docker File: https://takacsmark.com/dockerfile-tutorial-by-example-dockerfile-best-practices-2018/
 * Dockerizing Jmeter: https://www.blazemeter.com/blog/make-use-of-docker-with-jmeter-learn-how
