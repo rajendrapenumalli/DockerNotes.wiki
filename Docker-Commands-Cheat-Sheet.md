@@ -1,3 +1,11 @@
+### Docker Hub 
+| Command  | Description |
+| ------------- | ------------- |
+|docker search searchterm|Search Docker Hub for images.|
+|docker pull user/image	| Downloads an image from Docker Hub.|
+|docker login	| Authenticate to Docker Hub (or other Docker registry).|
+|docker push user/image	|Uploads an image to Docker Hub. You must be authenticated to run this command.|
+
 ### Docker Images
 
 | Command  | Description |
@@ -16,6 +24,11 @@
 | docker logs [container name or ID]  | Displays the logs from a running container.  |
 |docker port [container name or ID]| Displays the exposed port of a running container.|
 |docker diff [container name or ID]|Lists the changes made to a container.|
+|docker attach [container name or ID] |	Changes the command prompt from the host to a running container.|
+|docker start [container name or ID]	| Start a container.|
+|docker stop [container name or ID]	| Stop a container. |
+|docker rm -f [container name or ID]	| Delete a container.|
+|docker exec [container name or ID] shell command |	Executes a command within a running container.|
 
 
 ### Docker volumes
