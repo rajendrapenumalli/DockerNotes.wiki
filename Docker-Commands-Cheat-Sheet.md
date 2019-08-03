@@ -4,6 +4,7 @@
 |docker search searchterm|Search Docker Hub for images.|
 |docker pull user/image	| Downloads an image from Docker Hub.|
 |docker login	| Authenticate to Docker Hub (or other Docker registry).|
+|docker logout	| Logs out from Docker registry |
 |docker push user/image	|Uploads an image to Docker Hub. You must be authenticated to run this command.|
 
 ### Docker Images
@@ -14,6 +15,11 @@
 |docker history user/image|Lists the history of an image|
 |docker run -it user/image| Runs an image, creating a container and changing the terminal to the terminal within the container. |
 |docker run -p $HOSTPORT:$CONTAINERPORT -d user/image | Run an image in detached mode with port forwarding.|
+|docker commit user/image	| Save a container as an image.
+|docker save user/image	|Save an image to a tar archive.
+|docker build -t sampleuser/ubuntu . |	Builds a Docker image from a Dockerfile in the current directory.|
+|docker load |	Loads an image from file.|
+
 
 ### Docker Containers
 
