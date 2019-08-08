@@ -1,1 +1,22 @@
 ### Installation Procedure Docker CE Engine on Ubuntu 18.04 
+
+### Installing Docker On Ubuntu
+
+* sudo apt-get update
+* sudo apt-get remove docker docker-engine docker.io
+* sudo apt install docker.io
+* sudo systemctl start docker
+* sudo systemctl enable docker
+* docker --version
+
+* Add the docker group if it doesn't already exist:
+
+     *  _**sudo groupadd docker**_
+
+*  Add the connected user "$USER" to the docker group. Change the user name to match your preferred user if you do not want to use your current user:
+
+     *  **_sudo gpasswd -a $USER docker_**
+
+* Either do a _**newgrp docker**_ or log out/in to activate the changes to groups, Run Test Container to check if you can run docker without sudo.
+
+     *  **_docker run hello-world_**
