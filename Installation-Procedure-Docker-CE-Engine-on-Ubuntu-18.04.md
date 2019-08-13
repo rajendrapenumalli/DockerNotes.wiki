@@ -2,12 +2,12 @@
 
 ### Installing Docker On Ubuntu
 
-* sudo apt-get update
-* sudo apt-get remove docker docker-engine docker.io
-* sudo apt install docker.io
-* sudo systemctl start docker
-* sudo systemctl enable docker
-* docker --version
+* _**sudo apt-get update**_
+* _**sudo apt-get remove docker docker-engine docker.io**_
+* _**sudo apt install docker.io**_
+* _**sudo systemctl start docker**_
+* _**sudo systemctl enable docker**_
+* _**docker --version**_
 
 * Add the docker group if it doesn't already exist:
 
