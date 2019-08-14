@@ -1,3 +1,10 @@
+#Docker Architecture
+
+![Image](https://www.maheshkumar.xyz/assets/img/docker_architecture.jpg)
+
+
+
+
 ### Docker Life Cycle 
 Docker file   ---->>>  Docker Image ---->>>  Docker Container
 
