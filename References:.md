@@ -6,7 +6,11 @@
 * Docker Alpine Image: https://github.com/gliderlabs/docker-alpine
 * http://containertutorials.com/docker-compose/spring-boot-app.html
 http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-compose
-
+* How to access Docker Container as localhost: https://medium.com/@katopz/use-nginx-to-bind-localhost-to-docker-ee804387e1ba
+* docker-container-management-with-examples: https://medium.com/bb-tutorials-and-thoughts/docker-container-management-with-examples-c280906158a8
+* running-a-docker-container-as-a-non-root-user:  https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15
+#### DB Related
+* customize-your-mysql-database-in-docker: https://medium.com/better-programming/customize-your-mysql-database-in-docker-723ffd59d8fb
 
 
 ### Other References:
