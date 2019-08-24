@@ -17,7 +17,8 @@ http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-
 #### Docker Indepth
 * lifecycle-of-docker-container : https://medium.com/@nagarwal/lifecycle-of-docker-container-d2da9f85959
 
-
+### Docker for Test Container
+* dockerize-your-integration-tests : https://medium.zenika.com/dockerize-your-integration-tests-8d26a7425baa
 
 ### Other References:
 * https://hub.docker.com/r/smartbear/ready-api-soapui-testrunner/
