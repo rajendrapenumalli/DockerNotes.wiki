@@ -20,6 +20,7 @@ http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-
 ### Docker for Test Container
 * dockerize-your-integration-tests : https://medium.zenika.com/dockerize-your-integration-tests-8d26a7425baa
 * testing-with-testcontainers : https://medium.com/@BrightMarbles_63901/testing-with-testcontainers-956c16fcb84d
+* https://medium.com/@bsideup/testing-your-docker-containers-with-testcontainers-and-groovy-3b9ef97ad1c2
 
 ### Other References:
 * https://hub.docker.com/r/smartbear/ready-api-soapui-testrunner/
