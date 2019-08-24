@@ -24,5 +24,8 @@ http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-
 * https://medium.com/@justipops/containerized-spring-integration-tests-using-test-containers-and-localstack-78b0e5018e99
 * https://medium.com/@trinhthethanh25390/build-an-application-contains-integration-test-using-testcontainers-b89e13f53b56
 
+### Testing Docker Images
+* https://medium.com/@aelsabbahy/tutoriaal-how-to-test-your-docker-image-in-half-a-second-bbd13e06a4a9
+
 ### Other References:
 * https://hub.docker.com/r/smartbear/ready-api-soapui-testrunner/
