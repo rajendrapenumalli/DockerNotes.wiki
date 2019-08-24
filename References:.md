@@ -1,3 +1,5 @@
+# Docker Basics
+* https://medium.com/@toayushofficial/working-with-docker-b9d14f1c4d08
 * https://github.com/wsargent/docker-cheat-sheet#prune
 * https://github.com/wsargent/docker-cheat-sheet
 * Blog for Basics of Docker File: https://takacsmark.com/dockerfile-tutorial-by-example-dockerfile-best-practices-2018/
@@ -14,6 +16,7 @@ http://containertutorials.com/docker-compose/nginx-flask-postgresql.html#docker-
 
 #### Docker Indepth
 * lifecycle-of-docker-container : https://medium.com/@nagarwal/lifecycle-of-docker-container-d2da9f85959
+
 
 
 ### Other References:
